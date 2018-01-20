@@ -10,4 +10,4 @@ main function 이 끝났을때, 0 ( 또는 < cstdlib >의 EXIT_SUCCESS 매크로
 ### 1.6.1 assertions
     #define NDEBUG
     #include < cassert >
-와 같이하면 assert가 
+와 같이하면 assert가 비활성화 된다
