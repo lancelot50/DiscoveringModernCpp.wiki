@@ -1,3 +1,7 @@
+Summary of Book "Discovering Modern C++"
+
+***
+
 # Chapter 1 C++ basics
 ## 1.1
 ### 1.5.5 main function
