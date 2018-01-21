@@ -141,8 +141,8 @@ endl은 개행문자를 생성한다.  \n은 버퍼를 비우지 않는데 반�
 ### 1.7.5 Formatting
 boolean 값은 기본적으로 0과 1로 출력하지만 true와 false로 표시할 수 있다.
 
-    cout  "pi < 3 is "  (pi < 3)  '\n';
-    cout  "pi < 3 is "  boolalpha  (pi < 3)  '\n';
+    cout  "pi << 3 is " << (pi < 3) << '\n';
+    cout  "pi << 3 is " <<  boolalpha << (pi < 3) << '\n';
 
 ### 1.7.6 Dealing with I/O Errors
 stream은 예외를 발생시키지 않는데, 그것은 스트림이 예외처리보다 먼저나왔기때문에, 그동안 작성된 소프트웨어와 호환성을 유지하기 위해서이다.
