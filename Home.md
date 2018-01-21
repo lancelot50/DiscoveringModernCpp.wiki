@@ -22,7 +22,7 @@ main function 이 끝났을때, 0 ( 또는 < cstdlib >의 EXIT_SUCCESS 매크로
 C++11 에서 함수가 예외를 던지지 않아야 한다는 걸 지정하는 새로운 지정자를 추가했다.
     double squre_root(double x) noexcept
     {
-        ...
+    ...
     }
 만약 지정자를 추가한 곳에서 예외가 발생하면 프로그램을 종료한다.
 ### 1.6.2 Static Assertions
