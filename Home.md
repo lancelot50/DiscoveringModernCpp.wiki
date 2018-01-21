@@ -19,7 +19,7 @@ main function 이 끝났을때, 0 ( 또는 < cstdlib >의 EXIT_SUCCESS 매크로
 > 요기 번역 조금 이상한데 나중에 확인
 #### 1.6.2.3 Catching
 #### 1.6.2.4 Who Throws?
- C++11 에서 함수가 예외를 던지지 않아야 한다는 걸 지정하는 새로운 지정자를 추가했다.
+C++11 에서 함수가 예외를 던지지 않아야 한다는 걸 지정하는 새로운 지정자를 추가했다.
     double squre_root(double x) noexcept
     {
         ...
