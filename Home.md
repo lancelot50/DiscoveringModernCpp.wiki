@@ -14,14 +14,20 @@ C++11에서는 auto가 추가됨
 ### 1.2.1 Constants
 ### 1.2.2 Literals
 C++14에서 0b 또는 0B라는 접두사를 붙이는 2진수 literal을 도입했다.
+
     int b1= 0 b 11111010; // int b1= 250;
 
-To improve readability of long literals, C++14 allows us to separate the digits with apostrophes:
+C++14에서는 길이가 긴 literal의 가독성 향상을 위해 (') 로 숫자를 불니할 수 있다.
 
     long d= 6'546' 687 ' 616' 861 ' 129l;
     unsigned long ulx= 0x139 ' ae3b '2ab0 '94f3;
     int b= 0b101 ' 1001 ' 0011 ' 1010 ' 1101 ' 1010 ' 0001;
     const long double pi= 3.141 ' 592 ' 653'589 ' 793'238 '462l;
+### 1.2.3 Non-narrowing Initialization
+변수의 범위를 넘어선 초기화를 할 경우 암시적 변환을 통해 초기화를 진행하게 되는데 C++11에서는 명시적으로 그것을 막을 수 있는 방법이 추가되었다.
+
+    int i1= 3.14; // compiles despite narrowing ( our risk)
+    int i1n= { 3.14 }; // Narrowing ERROR: fractional part lost
  
 ### 1.5.5 main function
 main function 이 끝났을때, 0 ( 또는 < cstdlib >의 EXIT_SUCCESS 매크로)은 성공을 나타내고 다른 모든 값은 실패를 나타낸다.
