@@ -28,6 +28,12 @@ C++14에서는 길이가 긴 literal의 가독성 향상을 위해 (') 로 숫�
 
     int i1= 3.14; // compiles despite narrowing ( our risk)
     int i1n= { 3.14 }; // Narrowing ERROR: fractional part lost
+
+### 1.2.4 Scopes
+#### 1.2.4.1 Global Definition
+#### 1.2.4.2 Local Definition
+#### 1.2.4.3 Hiding
+> 요기 매크로 관련해서 번역이 조금 이상한 곳이 있음.
  
 ### 1.5.5 main function
 main function 이 끝났을때, 0 ( 또는 < cstdlib >의 EXIT_SUCCESS 매크로)은 성공을 나타내고 다른 모든 값은 실패를 나타낸다.
