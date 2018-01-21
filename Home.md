@@ -12,7 +12,7 @@ Summary of Book "Discovering Modern C++"
     std::this_thread::sleep_for(std::chrono::seconds(1));
 ***
 ## 1.2 Variables
-C++11에서는 auto가 추가됨
+C++11에서는 변수탑입을 추론할 수 있는 auto가 추가됨
 ### 1.2.1 Constants
 ### 1.2.2 Literals
 C++14에서 0b 또는 0B라는 접두사를 붙이는 2진수 literal을 도입했다.
