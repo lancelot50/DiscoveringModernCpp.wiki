@@ -93,9 +93,8 @@ C++11에 새로 추가됨
 ### 1.5.3 inlining
 ### 1.5.4 Overloading
 Overloading된 함수를 호출하면 compiler는 overload resolution을 수행한다.
-
-* Is there an overload that matches the argument type(s) exactly? Take it; otherwise:
-* Are there overloads that match after conversion? How many?
+* 1. 인수타입과 정확하게 일치하는 overload가 있는가? 그렇다면 그걸 취한다; 아니라면:
+* 2. 변환 후 일치하는 overload가 있는가? 얼마나 많이?
   * 0: Error: No matching function found.
   * 1: Take it.
   * 1개 초과: Error: ambiguous call.
