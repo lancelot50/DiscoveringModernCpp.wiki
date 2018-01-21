@@ -139,3 +139,9 @@ endl은 개행문자를 생성한다.  \n은 버퍼를 비우지 않는데 반�
 ### 1.7.3 Input/Output with Files
 ### 1.7.4 Generic Stream Concept
 ### 1.7.5 Formatting
+boolean 값은 기본적으로 0과 1로 출력하지만 true와 false로 표시할 수 있다.
+
+    cout  "pi < 3 is "  (pi < 3)  '\n';
+    cout  "pi < 3 is "  boolalpha  (pi < 3)  '\n';
+
+### 1.7.6 Dealing with I/O Errors
