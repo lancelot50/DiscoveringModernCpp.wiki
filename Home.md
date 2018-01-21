@@ -3,6 +3,7 @@ Summary of Book "Discovering Modern C++"
 ***
 
 # Chapter 1 C++ basics
+***
 ## 1.1 Ourt First Program
 프로그램 실행후 결과를 볼때 C++11부터 대기할 수 있는 function이 추가되었다.
 
@@ -36,6 +37,8 @@ C++14에서는 길이가 긴 literal의 가독성 향상을 위해 (') 로 숫�
 #### 1.2.4.3 Hiding
 > 요기 매크로 관련해서 번역이 조금 이상한 곳이 있음.
 
+***
+
 ## 1.3 Operators
 ### 1.3.1 Arithmetic Operators
 ### 1.3.2 Boolean Operators 
@@ -50,6 +53,8 @@ C++11 에서 alignof() operator가 추가되었다.
 ### 1.3.10 Overloading
 ### 1.3.11 Operator Precedence
 ### 1.3.12 Avoid Side Effects!
+
+***
 
 ## 1.4 Expressions and Statements
 모든 expression에 ;을 추가하면 statement가 된다
@@ -73,6 +78,8 @@ C++11에 새로 추가됨
 
 #### 1.4.4.4 Loop Contorl
 #### 1.4.4.5 goto
+
+***
 
 ## 1.5 Functions
 ### 1.5.5 main function
