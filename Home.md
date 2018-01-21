@@ -2,7 +2,7 @@ Summary of Book "Discovering Modern C++"
 
 ***
 
-# Chapter 1 C++ basics
+1. Chapter 1 C++ basics
 ## 1.1
 ### 1.5.5 main function
 main function 이 끝났을때, 0 ( 또는 < cstdlib >의 EXIT_SUCCESS 매크로)은 성공을 나타내고 다른 모든 값은 실패를 나타낸다.
@@ -28,4 +28,5 @@ C++11 에서 함수가 예외를 던지지 않아야 한다는 걸 지정하는 
     }
 만약 지정자를 추가한 곳에서 예외가 발생하면 프로그램을 종료한다.
 ### 1.6.2 Static Assertions
- C++11 에 추가되었다.
+ compile 과정에서 감지하는 오류를 발생시키는 static_assert가 C++11 에 추가되었다.
+## 1.7 I/O
