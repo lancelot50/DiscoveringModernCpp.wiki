@@ -9,6 +9,7 @@ Summary of Book "Discovering Modern C++"
     #include<chrono>
     #include<thread>
     std::this_thread::sleep_for(std::chrono::seconds(1));
+***
 ## 1.2 Variables
 C++11에서는 auto가 추가됨
 ### 1.2.1 Constants
@@ -70,7 +71,10 @@ C++11에 새로 추가됨
     for (int i : primes)
         std::cout<< i <<" ";
 
+#### 1.4.4.4 Loop Contorl
+#### 1.4.4.5 goto
 
+## 1.5 Functions
 ### 1.5.5 main function
 main function 이 끝났을때, 0 ( 또는 < cstdlib >의 EXIT_SUCCESS 매크로)은 성공을 나타내고 다른 모든 값은 실패를 나타낸다.
 ## 1.6 Error handling
