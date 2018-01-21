@@ -13,11 +13,11 @@ Summary of Book "Discovering Modern C++"
 C++11에서는 auto가 추가됨
 ### 1.2.1 Constants
 ### 1.2.2 Literals
-* C++14에서 0b 또는 0B라는 접두사를 붙이는 2진수 literal을 도입했다.
-
+C++14에서 0b 또는 0B라는 접두사를 붙이는 2진수 literal을 도입했다.
     int b1= 0 b 11111010; // int b1= 250;
 
-*To improve readability of long literals, C++14 allows us to separate the digits with apostrophes:
+To improve readability of long literals, C++14 allows us to separate the digits with apostrophes:
+
     long d= 6'546' 687 ' 616' 861 ' 129l;
     unsigned long ulx= 0x139 ' ae3b '2ab0 '94f3;
     int b= 0b101 ' 1001 ' 0011 ' 1010 ' 1101 ' 1010 ' 0001;
