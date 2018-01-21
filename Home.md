@@ -38,7 +38,23 @@ C++14에서는 길이가 긴 literal의 가독성 향상을 위해 (') 로 숫�
 ## 1.3 Operators
 ### 1.3.1 Arithmetic Operators
 ### 1.3.2 Boolean Operators 
+### 1.3.3 Bitwise Operators
+### 1.3.4 Assignment
+### 1.3.5 Program Flow
+### 1.3.6 Memory Handling
+### 1.3.7 Access Operators
+### 1.3.8 Type Handling
+C++11 에서 alignof() operator가 추가되었다.
+### 1.3.9 Error Handling
+### 1.3.10 Overloading
+### 1.3.11 Operator Precedence
+### 1.3.12 Avoid Side Effects!
 
+## 1.4 Expressions and Statements
+모든 expression에 ;을 추가하면 statement가 된다
+### 1.4.1 Expressions
+### 1.4.2 Statements
+끝에 ;이 오는 expression을 Statement라고 한다
 
 ### 1.5.5 main function
 main function 이 끝났을때, 0 ( 또는 < cstdlib >의 EXIT_SUCCESS 매크로)은 성공을 나타내고 다른 모든 값은 실패를 나타낸다.
