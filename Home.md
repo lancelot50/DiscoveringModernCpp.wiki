@@ -55,7 +55,10 @@ C++11 에서 alignof() operator가 추가되었다.
 ### 1.4.1 Expressions
 ### 1.4.2 Statements
 끝에 ;이 오는 expression을 Statement라고 한다
-
+### 1.4.3 Branching
+#### 1.4.3.1 if-Statement
+#### 1.4.3.2 Conditional Expression
+?: 는 expression 이므로 변수를 초기화하는데 사용할 수 있다.
 ### 1.5.5 main function
 main function 이 끝났을때, 0 ( 또는 < cstdlib >의 EXIT_SUCCESS 매크로)은 성공을 나타내고 다른 모든 값은 실패를 나타낸다.
 ## 1.6 Error handling
