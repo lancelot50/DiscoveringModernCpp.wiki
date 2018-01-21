@@ -2,8 +2,17 @@ Summary of Book "Discovering Modern C++"
 
 ***
 
-1. Chapter 1 C++ basics
-## 1.1
+# Chapter 1 C++ basics
+## 1.1 Ourt First Program
+프로그램 실행후 결과를 볼때 C++11부터 대기할 수 있는 function이 추가되었다.
+
+    #include<chrono>
+    #include<thread>
+    std::this_thread::sleep_for(std::chrono::seconds(1));
+## 1.2 Variables
+C++11에서는 auto가 추가됨
+### 1.2.1 Constants
+### 1.2.2 Literals
 ### 1.5.5 main function
 main function 이 끝났을때, 0 ( 또는 < cstdlib >의 EXIT_SUCCESS 매크로)은 성공을 나타내고 다른 모든 값은 실패를 나타낸다.
 ## 1.6 Error handling
