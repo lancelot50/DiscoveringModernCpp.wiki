@@ -82,8 +82,31 @@ C++11에 새로 추가됨
 ***
 
 ## 1.5 Functions
+### 1.5.1 Arguments
+#### 1.5.1.1 Call by Value
+#### 1.5.1.2 Call by Reference
+끝에 mutable관련 애매한 번역이 있다.
+#### 1.5.1.3 Defaults
+### 1.5.2 Returning Results
+#### 1.5.2.1 Returning Large Amounts of Data
+#### 1.5.2.2 Returning Nothing
+### 1.5.3 inlining
+### 1.5.4 Overloading
+Overloading된 함수를 호출하면 compiler는 overload resolution을 수행한다.
+
+1. Is there an overload that matches the argument type(s) exactly? Take it; otherwise:
+2. Are there overloads that match after conversion? How many?
+  * 0: Error: No matching function found.
+  * 1: Take it.
+  * 1개 초과: Error: ambiguous call.
+
+
+
 ### 1.5.5 main function
 main function 이 끝났을때, 0 ( 또는 < cstdlib >의 EXIT_SUCCESS 매크로)은 성공을 나타내고 다른 모든 값은 실패를 나타낸다.
+
+***
+
 ## 1.6 Error handling
 ### 1.6.1 assertions
 
