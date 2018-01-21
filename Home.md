@@ -94,8 +94,8 @@ C++11에 새로 추가됨
 ### 1.5.4 Overloading
 Overloading된 함수를 호출하면 compiler는 overload resolution을 수행한다.
 
-1. Is there an overload that matches the argument type(s) exactly? Take it; otherwise:
-2. Are there overloads that match after conversion? How many?
+* Is there an overload that matches the argument type(s) exactly? Take it; otherwise:
+* Are there overloads that match after conversion? How many?
   * 0: Error: No matching function found.
   * 1: Take it.
   * 1개 초과: Error: ambiguous call.
