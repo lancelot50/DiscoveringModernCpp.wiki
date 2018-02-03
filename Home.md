@@ -154,4 +154,5 @@ stream은 예외를 발생시키지 않는데, 그것은 스트림이 예외처�
 C++11에서 list initialization은 더 이상 narrowing 할 수 없다.
 
     int v[]={1.0, 2.0, 3.0};     // C++11에서 오류: narrowing
+### 1.8.2 Pointers
 
