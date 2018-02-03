@@ -155,4 +155,12 @@ C++11에서 list initialization은 더 이상 narrowing 할 수 없다.
 
     int v[]={1.0, 2.0, 3.0};     // C++11에서 오류: narrowing
 ### 1.8.2 Pointers
+C++11에서 포인터 초기화가 추가됨.
 
+    int* ip3 = nullptr;   // C++11 이상
+    int* ip4{};           // 이하동문
+
+이전 버전에서는 아래와 같이 했었다.
+
+    int* ip3= 0;     // better not in C++11 and later
+    int* ip4= NULL ; // ditto
