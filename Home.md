@@ -213,6 +213,8 @@ It can only moved :
  * unique_ptr과는 다르게 여러곳에서 사용되는 메모리를 가리킬때 사용한다.  
  * thread를 포함해서 shared_ptr이 참조하는 메모리가 더 이상 없을때, 자동으로 메모리는 해제된다.
 
+shared_ptr은 복사가능하다
+
     shared_ptr<double> f()
     {
         shared_ptr<double> p1{new double}
