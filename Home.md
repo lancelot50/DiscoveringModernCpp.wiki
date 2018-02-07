@@ -169,3 +169,63 @@ Pointers serve tow purposes:
  * Referring to objects; and
  * Managing dynamic memory.
 ### 1.8.3 Smart Pointers
+C++11에 추가된 3가지 스마트 포인터
+ * unique_ptr
+ * shared_ptr
+ * weak_ptr
+All smart pointers are defined in the header <memory>.
+#### 1.8.3.1 Unique Pointer
+    int main()
+    {
+        unique_ptr<double> dp{new double};
+        *dp=7;
+    }
+raw-pointer와 다른점은 자동으로 메모리를 제거해준다는 점이다.  따라서 아래와 같은 용법은 안된다.
+
+    double d;
+    unique_ptr<double> dd{&d};    // Error : causes illigal deletion
+unique pointer를 다른 포인터에 대입하는 것은 안되기 때문에, raw-pointer에서 데이터만 참조하고 싶을때는 member function을 이용해야한다.
+
+    double* raw_dp=dp.get();
+
+    unique_ptr<double> dp2{dp};    // Error : no copy allowed
+    dp2=dp;                        // ditto
+
+It can only moved :
+
+    unique_ptr<double> dp2{move(dp)};
+    dp3=move(dp2);
+
+아래와 같은 경우는 function 의 반환값이 move되기때문에 가능한 방법이며 move()가 명시적으로 필요하지않다.
+
+    std:unique_ptr<double> f()
+    {    
+        return std:unique_ptr<double>{new double};
+    }
+
+    int main()
+    {
+        unique_ptr<double> dp3;
+        dp3=f();
+    }
+
+#### 1.8.3.2 Shared Pointer
+ * unique_ptr과는 다르게 여러곳에서 사용되는 메모리를 가리킬때 사용한다.  
+ * thread를 포함해서 shared_ptr이 참조하는 메모리가 더 이상 없을때, 자동으로 메모리는 해제된다.
+
+    shared_ptr<double> f()
+    {
+        shared_ptr<double> p1{new double}
+        shared_ptr<double> p2{new double}
+        cout<<"p3.use_count() ="<< p3.use_count()<<endl;
+        return p3;
+    }
+
+    int main()
+    {
+        shared_ptr<double> p=f();
+        cout<<"p.use_count() = "<<p.use_count()<<<endl;
+    }
+
+
+#### 1.8.3.3 Weak Pointer
