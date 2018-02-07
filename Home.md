@@ -164,3 +164,8 @@ C++11에서 포인터 초기화가 추가됨.
 
     int* ip3= 0;     // better not in C++11 and later
     int* ip4= NULL ; // ditto
+
+Pointers serve tow purposes:
+ * Referring to objects; and
+ * Managing dynamic memory.
+### 1.8.3 Smart Pointers
