@@ -229,5 +229,14 @@ shared_ptr은 복사가능하다
         cout<<"p.use_count() = "<<p.use_count()<<<endl;
     }
 
+shared_ptr은 reference count를 담당하는 managing 부분과 business data를 담고있는 부분이 따로 메모리에 할당되는데 아래처럼
+ make_shared를 이용하면 옆에다 저장해서 caching에 효율적이다.
+
+    shared_ptr<double> p1=make_shared<double>();
+
+make_shared는 shared_ptr을 반환하므로 아래와 같이 쓸 수 있다.
+
+    auto p1=make_shared<double>();
+
 
 #### 1.8.3.3 Weak Pointer
