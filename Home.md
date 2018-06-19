@@ -285,5 +285,10 @@ valarray 는 자체적인 타입또는 float로만 동작할 수 있다. 2*w는 
 #### 1.9.2.4 Nestable Comments
 
     #if 0 
+       ... blahblah
     #endif
 과 같은식
+## 1.10 Exercises
+### 1.10.1 Age
+### 1.10.2 Arrays and Pointers
+### 1.10.3 Read the Header of a Matrix Market Data File
