@@ -173,7 +173,8 @@ C++11에 추가된 3가지 스마트 포인터
  * unique_ptr
  * shared_ptr
  * weak_ptr
-All smart pointers are defined in the header <memory>.
+
+All smart pointers are defined in the header < memory >.
 #### 1.8.3.1 Unique Pointer
     int main()
     {
