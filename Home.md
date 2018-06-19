@@ -275,4 +275,15 @@ valarray는 요소별 연산을 제공하는 1차원 배열이다.
 
 valarray 는 자체적인 타입또는 float로만 동작할 수 있다. 2*w는 valarray<float>과 int의 지원하지 않는 연산이므로 컴파일오류가 발생.
     
+## 1.9 Structuring Software Project
+### 1.9.1 Comments
+중첩된 주석은 1.9.2.4에서 설명하는 #if를 사용해 구현할 수 있다
+### 1.9.2 Preprocessor Directive
+#### 1.9.2.1 Macros
+#### 1.9.2.2 Inclusion
+#### 1.9.2.3 Conditional Compilation 
+#### 1.9.2.4 Nestable Comments
 
+    #if 0 
+    #endif
+과 같은식
