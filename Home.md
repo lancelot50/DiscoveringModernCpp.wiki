@@ -246,3 +246,33 @@ make_shared는 shared_ptr을 반환하므로 아래와 같이 쓸 수 있다.
 
 ### 1.8.4 Reference
 C++11 에서는 레퍼런스와 비슷하게 동작하는 reference_wrapper 클래스를 제공한다
+
+### 1.8.5 Comparison between Pointers and References
+
+### 1.8.6 Do Not Refer to Outdated Data!
+
+### 1.8.7 Containers for Arrays
+
+#### 1.8.7.1 Standard Vector
+C++11 에서는 Initializer List로 초기화가 가능하다.
+
+    std::vector<float> v={1,2,3}, w={7,8,9};
+
+#### 1.8.7.2 valarray
+valarray는 요소별 연산을 제공하는 1차원 배열이다.
+
+    #include<iostream>
+    #include<valarray>
+
+    int main()
+    {
+        std::valarray<float> v={1,2,3}, w={7,8,9}, s=v+2.0f*w;
+        v=sin(s);
+        for(float x: v)
+            std::cout<<' ;;
+        std::cout<<'\n';
+    }
+
+valarray 는 자체적인 타입또는 float로만 동작할 수 있다. 2*w는 valarray<float>과 int의 지원하지 않는 연산이므로 컴파일오류가 발생.
+    
+
