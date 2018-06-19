@@ -242,5 +242,7 @@ make_shared는 shared_ptr을 반환하므로 아래와 같이 쓸 수 있다.
 
     auto p1=make_shared<double>();
 
-
 #### 1.8.3.3 Weak Pointer
+
+### 1.8.4 Reference
+C++11 에서는 레퍼런스와 비슷하게 동작하는 reference_wrapper 클래스를 제공한다
