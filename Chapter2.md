@@ -8,4 +8,4 @@
 ### 2.2.3 Access Operators
 ### 2.2.4 The Static Declarator for Classes
 ### 2.2.5 Member Functions
-### 2.3 Setting Values : Constructors and Assignments
+## 2.3 Setting Values : Constructors and Assignments
