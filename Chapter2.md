@@ -13,5 +13,6 @@
 C++은 세가지 특수 생성자를 갖는다.
 * Default Constructor
 * Copy Constructor
-* Move Constructor
+* Move Constructor ( C++11 or higher )
 #### 2.3.1.1 Default Constructor
+#### 2.3.1.2 Copy Constructor
