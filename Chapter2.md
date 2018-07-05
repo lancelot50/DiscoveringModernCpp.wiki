@@ -23,3 +23,7 @@ C++은 세가지 특수 생성자를 갖는다.
         std::unique_ptr<double[]> data;
     }
 이것은 메모리를 자동으로 해제할 뿐만 아니라 unique_ptr에서 복사생성자가 삭제되므로 컴파일러는 복사생성자를 자동으로 생성할 수 없다.  이로인해 우리는 사용자 정의 구현을 제공해야만 한다.
+
+#### 2.3.1.3 Conversion and Explicit Constructors
+#### 2.3.1.4 Delegation (C++11)
+#### 
