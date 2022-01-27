@@ -11,13 +11,14 @@ https://docs.microsoft.com/en-us/cpp/cpp/initializers?view=msvc-140
 #### Zero initialization 이 실행되는 case
 * static duration을 가지는 모든 이름있는 변수들.
 * value initialization 동안,  empty braces로 초기화된 scalar type 과 POD class type.
-* 멤버가 일부만 초기화된 Arrays 
+* 멤버가 일부만 초기화된 Arrays
 
-    struct my_struct{
+    struct my_struct
+    {
         int i;
         char c;
     };
-
+    
     int i0;              // zero-initialized to 0
     int main()
     {
