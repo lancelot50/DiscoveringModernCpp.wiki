@@ -13,10 +13,10 @@ https://docs.microsoft.com/en-us/cpp/cpp/initializers?view=msvc-140
 * value initialization 동안,  empty braces로 초기화된 scalar type 과 POD class type.
 * 멤버가 일부만 초기화된 Arrays 
 
-struct my_struct{
-    int i;
-    char c;
-};
+    struct my_struct{
+        int i;
+        char c;
+    };
 
 int i0;              // zero-initialized to 0
 int main() {
