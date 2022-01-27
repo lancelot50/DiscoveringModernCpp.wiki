@@ -12,7 +12,7 @@ https://docs.microsoft.com/en-us/cpp/cpp/initializers?view=msvc-140
 * static duration을 가지는 모든 이름있는 변수들.
 * value initialization 동안,  empty braces로 초기화된 scalar type 과 POD class type.
 * 멤버가 일부만 초기화된 Arrays
-
+```cpp
     struct my_struct
     {
         int i;
@@ -29,5 +29,5 @@ https://docs.microsoft.com/en-us/cpp/cpp/initializers?view=msvc-140
         int int_array[5] = { 8, 9, 10 };  // the fourth and fifth ints are initialized to 0
         my_struct a_struct{};   // i = 0, c = '\0'
     }
-
+```
 ### Default Initialization
