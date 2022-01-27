@@ -18,7 +18,7 @@ https://docs.microsoft.com/en-us/cpp/cpp/initializers?view=msvc-140
         int i;
         char c;
     };
-
+    
     int i0;              // zero-initialized to 0
     int main()
     {
