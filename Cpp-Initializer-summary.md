@@ -31,3 +31,11 @@ https://docs.microsoft.com/en-us/cpp/cpp/initializers?view=msvc-140
     }
     ```
 ### Default Initialization
+Default Initialization 은 class, struct 그리고 union 을 위한 초기화로서, default constructor로 초기화되는 것을 말한다.
+Default constructor는 아래와 같다
+1. initialization expression 이 없는경우
+1. new 와 함께 불리는 경우
+    ```cpp
+    MyClass mc1;
+    MyClass* mc3 = new MyClass;
+    ```
