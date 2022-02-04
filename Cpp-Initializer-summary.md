@@ -39,3 +39,4 @@ Default constructor는 아래와 같다
 MyClass mc1;
 MyClass* mc3 = new MyClass;
 ```
+class
