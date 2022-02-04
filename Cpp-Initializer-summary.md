@@ -35,7 +35,7 @@ Default Initialization 은 class, struct 그리고 union 을 위한 초기화로
 Default constructor는 아래와 같다
 1. initialization expression 이 없는경우
 1. new 와 함께 불리는 경우
-    ```cpp
-    MyClass mc1;
-    MyClass* mc3 = new MyClass;
-    ```
+```cpp
+MyClass mc1;
+MyClass* mc3 = new MyClass;
+```
