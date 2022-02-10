@@ -152,6 +152,39 @@ shared_ptr<int> sp = new int(1729); // the constructor is explicit; same error
 ```
 몇가지 케이스에서, class의 copy constructor 가 삭제되거나 접근불가능하다면, copy initialization은 컴파일 오류를 발생한다.
 ### Direct initialization
+Direct initialization 은 비어있지 않은 중괄호와 소괄호를 이용해서 초기화한다.  이것은 copy initialization 과 다르게, 명시적으로 생성자를 적용할 수 있다.  아래 경우에 발생한다.
+ * 변수가 비어있지않은 중괄호나 소괄호로 초기화될 때
+ * 변수가 new keyword와 비어있지않은 중괄호나 소괄호로 초기화 될때
+ * 변수가 static_cast 로 초기화될때
+ * 생성자에서, base classes 와 non-static members 가 initializer list 로 초기화 될 때
+ * lambda expression 안의 captured variable의 복사본
+아래의 코드는 Direct initialization의 몇가지 예제를 보여준다
+```cpp
+class BaseClass{
+public:
+    BaseClass(int n) :m_int(n){} // m_int is direct initialized
+private:
+    int m_int;
+};
+
+class DerivedClass : public BaseClass{
+public:
+    // BaseClass and m_char are direct initialized
+    DerivedClass(int n, char c) : BaseClass(n), m_char(c) {}
+private:
+    char m_char;
+};
+int main(){
+    BaseClass bc1(5);
+    DerivedClass dc1{ 1, 'c' };
+    BaseClass* bc2 = new BaseClass(7);
+    BaseClass bc3 = static_cast<BaseClass>(dc1);
+
+    int a = 1;
+    function<int()> func = [a](){  return a + 1; }; // a is direct initialized
+    int n = func();
+}
+```
 ### List initializiation
 ### Aggregate initialization
 ### Reference initialization
