@@ -84,5 +84,14 @@ global static object에 관한 추가정보 [main function and command-line argu
 
 ### Value initialization
 #### Value initialization 은 아래와 같은 경우에 발생한다
-* 
-####
+ *  
+#### Value initialization 은 아래와 같은 것을 한다.
+ *
+ *
+ * 
+ *
+### Copy initialization
+### Direct initialization
+### List initializiation
+### Aggregate initialization
+### Reference initialization
