@@ -84,12 +84,14 @@ global static object에 관한 추가정보 [main function and command-line argu
 
 ### Value initialization
 #### Value initialization 은 아래와 같은 경우에 발생한다
- *  
-#### Value initialization 은 아래와 같은 것을 한다.
- *
- *
- * 
- *
+ * 이름있는 값이 빈 중괄호 초기화 될때
+ * 익명의 임시 object가 빈 괄호나 중괄호를 사용해서 초기화될 때
+ * object가 new keyword 와 함께 빈 괄호나 중괄호로 초기화될 때
+#### Value initialization 은 아래와 같은 일을 한다.
+ * 적어도 1개의 public 생성자를 가진 클래스는, default 생성자를 부른다
+ * 생성자가 없는 non-union classes는, object를 zero-initialized 하고 default 생성자를 부른다
+ * array 는 각각 element가 value-initialied
+ * 다른 모든 케이스의 변수들은, zero initialied
 ### Copy initialization
 ### Direct initialization
 ### List initializiation
