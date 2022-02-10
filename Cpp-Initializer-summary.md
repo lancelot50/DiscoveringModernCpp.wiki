@@ -114,6 +114,7 @@ int main() {
  * exception 이 throw 되거나 caught 될때
  * non-static data member 가 = ( equal sign ) 으로 초기화될때
  * classes, struct, and union member 가 aggregate initialization 동안 copy intialization 으로 초기화 될때. 예로 Aggregate initialization 을 보라
+
 아래 코드는 copy initialization 의 몇가지 예제들이다
 ```cpp
 #include <iostream>
