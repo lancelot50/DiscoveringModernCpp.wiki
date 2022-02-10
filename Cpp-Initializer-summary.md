@@ -144,6 +144,13 @@ int main() {
     }
 }
 ```
+Copy initialization 은 명시적 생성자를 적용할 수 없다.
+```cpp
+vector<int> v = 10; // the constructor is explicit; compiler error C2440: cannot convert from 'int' to 'std::vector<int,std::allocator<_Ty>>'
+regex r = "a.*b"; // the constructor is explicit; same error
+shared_ptr<int> sp = new int(1729); // the constructor is explicit; same error
+```
+몇가지 케이스에서, class의 copy constructor 가 삭제되거나 접근불가능하다면, copy initialization은 컴파일 오류를 발생한다.
 ### Direct initialization
 ### List initializiation
 ### Aggregate initialization
