@@ -92,6 +92,20 @@ global static object에 관한 추가정보 [main function and command-line argu
  * 생성자가 없는 non-union classes는, object를 zero-initialized 하고 default 생성자를 부른다
  * array 는 각각 element가 value-initialied
  * 다른 모든 케이스의 변수들은, zero initialied
+```cpp
+class BaseClass {
+private:
+    int m_int;
+};
+
+int main() {
+    BaseClass bc{};     // class is initialized
+    BaseClass*  bc2 = new BaseClass();  // class is initialized, m_int value is 0
+    int int_arr[3]{};  // value of all members is 0
+    int a{};     // value of a is 0
+    double b{};  // value of b is 0.00000000000000000
+}
+```
 ### Copy initialization
 ### Direct initialization
 ### List initializiation
