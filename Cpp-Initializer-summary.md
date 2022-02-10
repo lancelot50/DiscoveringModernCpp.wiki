@@ -53,3 +53,5 @@ Array 는 초기화 표현식이 없을 경우 정해지지 않은 값(indetermi
     int int_arr[3];
     ```
     Array member 가 default constructor 가 없다면, 컴파일러는 오류를 낸다
+
+#### 상수의 기본 초기화
