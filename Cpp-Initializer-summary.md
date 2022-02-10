@@ -227,4 +227,13 @@ int main() {
 }
 ```
 ### Aggregate initialization
+Aggregate initialization 은, 아래와 같은 조건을 가진 array 나 class type(때때로 struct or union)을 위한 리스트 초기화의 형태이다
+ * private 나 protected member가 없다
+ * 명시적으로 defaulted 나 deleted 생성자를 제외하고, 사용자 제공 생성자가 없다.
+ * base classes 가 없다
+ * 가상 멤버 함수가 없다.
+```note
+
+```
+
 ### Reference initialization
