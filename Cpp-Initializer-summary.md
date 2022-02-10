@@ -285,5 +285,6 @@ myArr3: 8 9 10 0 0
 important
 Aggregate initialization동안 선언되었으나, 명시적으로 초기화되지 않은 array member는 0초기화 된다. 위의 myArr3 처럼.
 ```
-
+#### initializing unions and structs
+#### initializing aggregates that contain aggregates
 ### Reference initialization
