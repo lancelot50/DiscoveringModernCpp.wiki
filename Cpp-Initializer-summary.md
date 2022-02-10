@@ -35,21 +35,21 @@ Default Initialization 은 class, struct 그리고 union 을 위한 초기화로
 Default constructor는 아래와 같다
 1. initialization expression 이 없는경우
 1. new 와 함께 불리는 경우
-```cpp
-MyClass mc1;
-MyClass* mc3 = new MyClass;
-```
-만약 위와같은 경우 class, struct, or union 이 default contstructor 가 없다면, 컴파일러는 오류를 낸다.
+    ```cpp
+    MyClass mc1;
+    MyClass* mc3 = new MyClass;
+    ```
+    만약 위와같은 경우 class, struct, or union 이 default contstructor 가 없다면, 컴파일러는 오류를 낸다.
 
 Scalar 변수는 초기화 표현식이 없을 경우 정해지지 않은 값(indeterminated values) 으로 기본 초기화(default initialized) 된다.
-```cpp
-int i1;
-float f;
-char c;
-```
+    ```cpp
+    int i1;
+    float f;
+    char c;
+    ```
 
 Array 는 초기화 표현식이 없을 경우 정해지지 않은 값(indeterminated values) 으로 기본 초기화(default initialized) 된다.
-```cpp
-int int_arr[3];
-```
-Array member 가 default constructor 가 없다면, 컴파일러는 오류를 낸다
+    ```cpp
+    int int_arr[3];
+    ```
+    Array member 가 default constructor 가 없다면, 컴파일러는 오류를 낸다
