@@ -39,4 +39,17 @@ Default constructor는 아래와 같다
 MyClass mc1;
 MyClass* mc3 = new MyClass;
 ```
-class
+만약 위와같은 경우 class, struct, or union 이 default contstructor 가 없다면, 컴파일러는 오류를 낸다.
+
+Scalar 변수는 초기화 표현식이 없을 경우 정해지지 않은 값(indeterminated values) 으로 기본 초기화(default initialized) 된다.
+```cpp
+int i1;
+float f;
+char c;
+```
+
+Array 는 초기화 표현식이 없을 경우 정해지지 않은 값(indeterminated values) 으로 기본 초기화(default initialized) 된다.
+```cpp
+int int_arr[3];
+```
+Array member 가 default constructor 가 없다면, 컴파일러는 오류를 낸다
