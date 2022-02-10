@@ -232,8 +232,58 @@ Aggregate initialization 은, 아래와 같은 조건을 가진 array 나 class 
  * 명시적으로 defaulted 나 deleted 생성자를 제외하고, 사용자 제공 생성자가 없다.
  * base classes 가 없다
  * 가상 멤버 함수가 없다.
-```note
+```
+Note
+Visual Studio 2015 와 그 이전버전에서, aggregate 는 non-static member 일때, 중괄호나 equal initializer 를 가지는 것이 불가능했다. 이 제한은 C++14에 사라졌고, Visual Studio 2017 에 구현되었다.
+```
+Aggregate initializer는 =(equal sign) 이 있거나 없거나한, 중괄호 초기화 리스트로 구성된다.  예제는 아래와 같다.
+```cpp
+#include <iostream>
+using namespace std;
 
+struct MyAggregate{
+    int myInt;
+    char myChar;
+};
+
+struct MyAggregate2{
+    int myInt;
+    char myChar = 'Z'; // member-initializer OK in C++14
+};
+
+int main() {
+    MyAggregate agg1{ 1, 'c' };
+    MyAggregate2 agg2{2};
+    cout << "agg1: " << agg1.myChar << ": " << agg1.myInt << endl;
+    cout << "agg2: " << agg2.myChar << ": " << agg2.myInt << endl;
+
+    int myArr1[]{ 1, 2, 3, 4 };
+    int myArr2[3] = { 5, 6, 7 };
+    int myArr3[5] = { 8, 9, 10 };
+
+    cout << "myArr1: ";
+    for (int i : myArr1){
+        cout << i << " ";
+    }
+    cout << endl;
+
+    cout << "myArr3: ";
+    for (auto const &i : myArr3) {
+        cout << i << " ";
+    }
+    cout << endl;
+}
+```
+아래와 같은 출력을 보게 될 것이다.
+```cpp
+agg1: c: 1
+agg2: Z: 2
+myArr1: 1 2 3 4
+myArr3: 8 9 10 0 0
+```
+```
+important
+Aggregate initialization동안 선언되었으나, 명시적으로 초기화되지 않은 array member는 0초기화 된다. 위의 myArr3 처럼.
 ```
 
 ### Reference initialization
