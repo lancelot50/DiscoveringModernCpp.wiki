@@ -185,6 +185,45 @@ int main(){
     int n = func();
 }
 ```
-### List initializiation
+### 리스트 초기화(List initializiation)
+리스트 초기화는 변수가 중괄호 initializer list 로 초기화될때 발생한다. 중괄호 initializer lists 는 아래와 같은 경우에 사용된다
+ * 변수가 초기화될 때
+ * class가 new keyword로 초기화 될 때
+ * object가 function에서 return 될 때
+ * argument 가 함수에 넘겨질 때
+ * direct initialization에서 한 argument
+ * non-static data member initializer 에서
+ * 생성자 initializer list 에서
+아래 코드는 리스트 초기화의 몇가지 예시를 보여준다
+```cpp
+class MyClass {
+public:
+    MyClass(int myInt, char myChar) {}
+private:
+    int m_int[]{ 3 };
+    char m_char;
+};
+class MyClassConsumer{
+public:
+    void set_class(MyClass c) {}
+    MyClass get_class() { return MyClass{ 0, '\0' }; }
+};
+struct MyStruct{
+    int my_int;
+    char my_char;
+    MyClass my_class;
+};
+int main() {
+    MyClass mc1{ 1, 'a' };
+    MyClass* mc2 = new MyClass{ 2, 'b' };
+    MyClass mc3 = { 3, 'c' };
+
+    MyClassConsumer mcc;
+    mcc.set_class(MyClass{ 3, 'c' });
+    mcc.set_class({ 4, 'd' });
+
+    MyStruct ms1{ 1, 'a', { 2, 'b' } };
+}
+```
 ### Aggregate initialization
 ### Reference initialization
