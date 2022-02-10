@@ -31,7 +31,7 @@ https://docs.microsoft.com/en-us/cpp/cpp/initializers?view=msvc-140
     }
     ```
 ### Default Initialization
-Default Initialization 은 class, struct 그리고 union 을 위한 초기화로서, default constructor로 초기화되는 것을 말한다.
+기본초기화(Default Initialization)는 class, struct 그리고 union 을 위한 초기화로서, default constructor로 초기화되는 것을 말한다.
 Default constructor는 아래와 같다
 1. initialization expression 이 없는경우
 1. new 와 함께 불리는 경우
@@ -83,7 +83,7 @@ int main() {
 global static object에 관한 추가정보 [main function and command-line argument](https://docs.microsoft.com/en-us/cpp/cpp/main-function-command-line-args?view=msvc-170)
 
 ### Value initialization
-#### Value initialization 은 아래와 같은 경우에 발생한다
+#### 값 초기화(Value initialization)는 아래와 같은 경우에 발생한다
  * 이름있는 값이 빈 중괄호 초기화 될때
  * 익명의 임시 object가 빈 괄호나 중괄호를 사용해서 초기화될 때
  * object가 new keyword 와 함께 빈 괄호나 중괄호로 초기화될 때
@@ -107,7 +107,7 @@ int main() {
 }
 ```
 ### Copy initialization
-복사 초기화는 한 object를 초기화 할 때, 다른 object를 이용하는 것인다.  아래와 같은 경우에 발생한다.
+복사 초기화(Copy initialization)는 한 object를 초기화 할 때, 다른 object를 이용하는 것인다.  아래와 같은 경우에 발생한다.
  * 변수가 = ( equal sign) 으로 초기화될 때
  * 인자가 함수로 넘겨질때
  * object 가 함수로부터 리턴될 때
@@ -185,8 +185,8 @@ int main(){
     int n = func();
 }
 ```
-### 리스트 초기화(List initializiation)
-리스트 초기화는 변수가 중괄호 initializer list 로 초기화될때 발생한다. 중괄호 initializer lists 는 아래와 같은 경우에 사용된다
+### List initialization
+리스트 초기화(list initialization)는 변수가 중괄호 initializer list 로 초기화될때 발생한다. 중괄호 initializer lists 는 아래와 같은 경우에 사용된다
  * 변수가 초기화될 때
  * class가 new keyword로 초기화 될 때
  * object가 function에서 return 될 때
