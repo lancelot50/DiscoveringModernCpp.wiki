@@ -80,3 +80,6 @@ int main() {
     static MyClass mc1;     // {0, '\0'}
 }
 ```
+[main function and command-line argument](https://docs.microsoft.com/en-us/cpp/cpp/main-function-command-line-args?view=msvc-170)
+
+### Value initialization
