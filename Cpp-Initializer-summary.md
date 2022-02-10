@@ -54,4 +54,29 @@ Array 는 초기화 표현식이 없을 경우 정해지지 않은 값(indetermi
 ```
 Array member 가 default constructor 가 없다면, 컴파일러는 오류를 낸다
 
-#### Default initialization of constant variables
+#### 상수의 기본 초기화
+상수는 선언하면서 초기화되어야한다. 그렇지않은경우, 상수라면 컴파일에러를, 기본생성자가 없는 클래스 타입이라면 warning을 출력한다.
+```cpp
+class MyClass{};
+int main() {
+    //const int i2;   // compiler error C2734: const object must be initialized if not extern
+    //const char c2;  // same error
+    const MyClass mc1; // compiler error C4269: 'const automatic data initialized with compiler generated default constructor produces unreliable results
+}
+```
+#### static 변수의 기본 초기화
+static 변수는 초기화되지않고 선언되면, 0(암묵적으로 타입변환된)으로 초기화된다
+```cpp
+class MyClass {
+private:
+    int m_int;
+    char m_char;
+};
+
+int main() {
+    static int int1;       // 0
+    static char char1;     // '\0'
+    static bool bool1;   // false
+    static MyClass mc1;     // {0, '\0'}
+}
+```
