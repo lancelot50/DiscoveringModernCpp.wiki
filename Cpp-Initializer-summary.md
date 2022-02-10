@@ -107,6 +107,43 @@ int main() {
 }
 ```
 ### Copy initialization
+복사 초기화는 한 object를 초기화 할 때, 다른 object를 이용하는 것인다.  아래와 같은 경우에 발생한다.
+ * 변수가 = ( equal sign) 으로 초기화될 때
+ * 인자가 함수로 넘겨질때
+ * object 가 함수로부터 리턴될 때
+ * exception 이 throw 되거나 caught 될때
+ * non-static data member 가 = ( equal sign ) 으로 초기화될때
+ * classes, struct, and union member 가 aggregate initialization 동안 copy intialization 으로 초기화 될때. 예로 Aggregate initialization 을 보라
+아래 코드는 copy initialization 의 몇가지 예제들이다
+```cpp
+#include <iostream>
+using namespace std;
+
+class MyClass{
+public:
+    MyClass(int myInt) {}
+    void set_int(int myInt) { m_int = myInt; }
+    int get_int() const { return m_int; }
+private:
+    int m_int = 7; // copy initialization of m_int
+
+};
+class MyException : public exception{};
+int main() {
+    int i = 5;              // copy initialization of i
+    MyClass mc1{ i };
+    MyClass mc2 = mc1;      // copy initialization of mc2 from mc1
+    MyClass mc1.set_int(i);    // copy initialization of parameter from i
+    int i2 = mc2.get_int(); // copy initialization of i2 from return value of get_int()
+
+    try{
+        throw MyException();
+    }
+    catch (MyException ex){ // copy initialization of ex
+        cout << ex.what();
+    }
+}
+```
 ### Direct initialization
 ### List initializiation
 ### Aggregate initialization
