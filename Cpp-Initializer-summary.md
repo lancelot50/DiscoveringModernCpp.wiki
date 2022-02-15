@@ -286,5 +286,34 @@ important
 Aggregate initialization동안 선언되었으나, 명시적으로 초기화되지 않은 array member는 0초기화 된다. 위의 myArr3 처럼.
 ```
 #### initializing unions and structs
+만약 유니온이 생성자를 가지고있지않다면, single value로 초기화 할 수 있다(또는 다른 유니온의 인스턴스). 그 값은 첫번째 non-static field 를 초기화하는데 사용된다. 이것은, 첫번째 필드값이 첫번째 필드를 두번째 값이 두번째 필드를 초기화하는, 구조체 초기화와는 다르다. 아래 예제를 보고 비교해보자
+```cpp
+struct MyStruct {
+    int myInt;
+    char myChar;
+};
+union MyUnion {
+    int my_int;
+    char my_char;
+    bool my_bool;
+    MyStruct my_struct;
+};
+
+int main() {
+    MyUnion mu1{ 'a' };  // my_int = 97, my_char = 'a', my_bool = true, {myInt = 97, myChar = '\0'}
+    MyUnion mu2{ 1 };   // my_int = 1, my_char = 'x1', my_bool = true, {myInt = 1, myChar = '\0'}
+    MyUnion mu3{};      // my_int = 0, my_char = '\0', my_bool = false, {myInt = 0, myChar = '\0'}
+    MyUnion mu4 = mu3;  // my_int = 0, my_char = '\0', my_bool = false, {myInt = 0, myChar = '\0'}
+    //MyUnion mu5{ 1, 'a', true };  // compiler error: C2078: too many initializers
+    //MyUnion mu6 = 'a';            // compiler error: C2440: cannot convert from 'char' to 'MyUnion'
+    //MyUnion mu7 = 1;              // compiler error: C2440: cannot convert from 'int' to 'MyUnion'
+
+    MyStruct ms1{ 'a' };            // myInt = 97, myChar = '\0'
+    MyStruct ms2{ 1 };              // myInt = 1, myChar = '\0'
+    MyStruct ms3{};                 // myInt = 0, myChar = '\0'
+    MyStruct ms4{1, 'a'};           // myInt = 1, myChar = 'a'
+    MyStruct ms5 = { 2, 'b' };      // myInt = 2, myChar = 'b'
+}
+```
 #### initializing aggregates that contain aggregates
 ### Reference initialization
