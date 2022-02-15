@@ -330,3 +330,5 @@ int main() {
 ```
 
 ### Reference initialization
+
+### Initialization of external variables
