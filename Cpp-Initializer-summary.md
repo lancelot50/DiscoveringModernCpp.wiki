@@ -316,4 +316,17 @@ int main() {
 }
 ```
 #### initializing aggregates that contain aggregates
+Aggregate type 은 다른 aggregate type을 가질 수 있는데, 예를들어서, array of array, array of struct, 기타 등등 처럼. 이 type들은 아래 예제에서 보는 것과 같이 중첩된 중괄호셋트를 이용해서 초기화된다 
+```cpp
+struct MyStruct {
+    int myInt;
+    char myChar;
+};
+int main() {
+    int intArr1[2][2]{{ 1, 2 }, { 3, 4 }};
+    int intArr3[2][2] = {1, 2, 3, 4};
+    MyStruct structArr[]{ { 1, 'a' }, { 2, 'b' }, {3, 'c'} };
+}
+```
+
 ### Reference initialization
