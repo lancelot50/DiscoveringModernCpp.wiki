@@ -356,5 +356,18 @@ int main()
     int func( int& );
     ```
 * 함수 반환 타입 선언. 예시:
+    ```cpp
+    int& func( int& );
+    ```
+* 참조타입 클래스 멤버의 선언. 예시:
+    ```cpp
+    class c {public:   int& i;};
+    ```
+* extern처럼 명시적으로지정된 변수 선언
+    ```cpp
+    extern int& iVal;
+    ```
+참조타입 변수가 초기화될때, 컴파일러는 객체에 대한 참조를 만드는 것과 참조가 가리키는 임시 오브젝트를 만드는 것 사이의 선택을 위해, 아래에 있는 의사결정 그래프를 사용합니다.
+
 
 ### Initialization of external variables
