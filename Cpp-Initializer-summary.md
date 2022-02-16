@@ -368,6 +368,13 @@ int main()
     extern int& iVal;
     ```
 참조타입 변수가 초기화될때, 컴파일러는 객체에 대한 참조를 만드는 것과 참조가 가리키는 임시 오브젝트를 만드는 것 사이의 선택을 위해, 아래에 있는 의사결정 그래프를 사용합니다.
+
 ![참조 타입의 초기화를 위한 의사결정 그래프](https://docs.microsoft.com/en-us/cpp/cpp/media/vc38s71.gif?view=msvc-140)
+참조 타입의 초기화를 위한 의사결정 그래프
+
+volatile type(declared as volatile typename& identifier)으로의 참조는, 같은 타입의 volatile object또는 volatile로 선언되지 않은 오브젝트로 초기화될 수 있다. 그들은, 그러나, 상수 객체 타입으로 초기화될 수 없다. 유사하게, const type으로의 참조(declared as const typename& indentifier)는 같은 타입의 const 객체(또는 그타입 으로 변환을 가지는 어떤것) 또는, const로 선언되지 않은 객체로 초기화 될 수 있다. 그것들은, 그러나, 그타입의 volatile 객체로는 초기화 될 수 없다.
+
+const 또는 volatile 키워드로 규정되지 않은 참조는 const도 volatile도 아닌 것으로 선언된 객체로만 초기화할 수 있다.
 
 ### Initialization of external variables
+automatic, static, extern 변수의 선언은 initializer를 포함할 수 있다.  그러나, extern 변수의 선언은 오직 그 변수가 extern으로 선언되지 않은 경우에만 initializer를 포함할 수 있다.
