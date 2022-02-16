@@ -368,6 +368,6 @@ int main()
     extern int& iVal;
     ```
 참조타입 변수가 초기화될때, 컴파일러는 객체에 대한 참조를 만드는 것과 참조가 가리키는 임시 오브젝트를 만드는 것 사이의 선택을 위해, 아래에 있는 의사결정 그래프를 사용합니다.
-
+![참조 타입의 초기화를 위한 의사결정 그래프](https://docs.microsoft.com/en-us/cpp/cpp/media/vc38s71.gif?view=msvc-140)
 
 ### Initialization of external variables
