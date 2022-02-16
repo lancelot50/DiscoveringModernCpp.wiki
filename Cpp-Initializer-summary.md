@@ -330,5 +330,19 @@ int main() {
 ```
 
 ### Reference initialization
-
+레퍼런스타입은 그 레퍼런스 타입이 파생된 타입이나, 파생된 타입으로 변환될 수 있는 오브젝트로 초기화되어야한다. 예를 들면:
+```cpp
+// initializing_references.cpp
+int iVar;
+long lVar;
+int main()
+{
+    long& LongRef1 = lVar;        // No conversion required.
+    long& LongRef2 = iVar;        // Error C2440
+    const long& LongRef3 = iVar;  // OK
+    LongRef1 = 23L;               // Change lVar through a reference.
+    LongRef2 = 11L;               // Change iVar through a reference.
+    LongRef3 = 11L;               // Error C3892
+}
+```
 ### Initialization of external variables
