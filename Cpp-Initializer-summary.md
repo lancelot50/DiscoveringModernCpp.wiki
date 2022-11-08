@@ -2,7 +2,7 @@ https://docs.microsoft.com/en-us/cpp/cpp/initializers?view=msvc-140
 
 # Initializers
 ## Kind of Initialization
-### 1. Zero initialization
+### Zero initialization
 #### Zero initialization 은 암묵적으로(implicitly) 타입으로 변환된 zero value 값을 넣어주는 것이다.
 * Numeric variables : 0 ( or 0.0 or 0.000, etc.)
 * Char variables : '\0'
@@ -30,7 +30,7 @@ https://docs.microsoft.com/en-us/cpp/cpp/initializers?view=msvc-140
         my_struct a_struct{};   // i = 0, c = '\0'
     }
     ```
-### 1. Default Initialization
+### Default Initialization
 기본초기화(Default Initialization)는 class, struct 그리고 union 을 위한 초기화로서, default constructor로 초기화되는 것을 말한다.
 Default constructor는 아래와 같다
 1. initialization expression 이 없는경우
